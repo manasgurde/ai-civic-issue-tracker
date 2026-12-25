@@ -47,8 +47,8 @@ Follow these instructions to set up the project locally.
 
 ### 1️⃣ Clone the Repository
 ```bash
-git clone https://github.com/your-username/civic-intelligence-platform.git
-cd civic-intelligence-platform
+git clone https://github.com/manasgurde/ai-civic-issue-tracker.git
+cd ai-civic-issue-tracker
 ```
 
 ### 2️⃣ Backend Setup
